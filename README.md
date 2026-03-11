@@ -1,4 +1,4 @@
-# 🚀 Scalable Multi-Tenant MERN SaaS Platform
+# 🚀 Multi-Tenant MERN SaaS Platform
 
 A production-oriented **multi-tenant SaaS platform** built using the MERN stack. The system is designed to support multiple organizations on a single platform with strict tenant isolation, secure authentication, quota enforcement, and complete team collaboration capabilities.
 
