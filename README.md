@@ -197,7 +197,4 @@ JWT_REFRESH_SECRET=
 
 ---
 
-## 👨‍💻 Author
-
-Built to explore and implement **real‑world scalable SaaS architecture patterns** using the MERN stack.
 
